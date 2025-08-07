@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suzanne Collins Books - Pricing</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <style>
+        body {
+            background-color: rgba(128, 128, 128, 0.25);
+            font-family: 'Arial', sans-serif;
+        }
+        .pricing-container {
+            text-align: center;
+            padding: 80px 0;
+        }
+        .pricing-card {
+            padding: 20px;
+        }
+        .premium-box {
+            background-color: #e79b1a;
+            padding: 30px;
+            border-radius: 5px;
+            font-weight: bold;
+            color: black;
+        }
+        .btn-subscribe {
+            background-color: #e79b1a;
+            color: black;
+            font-weight: bold;
+            padding: 15px;
+            border: none;
+            width: 200px;
+        }
+        .btn-subscribe:hover {
+            background-color: #d58916;
+        }
+        .save-text {
+            font-size: 14px;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation-->
+        <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top" id="mainNav">
+            <div class="container px-4">
+                <a class="navbar-brand" href="#page-top">Suzanne Collins</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse justify-content-center" id="navbarResponsive">
+                    <ul class="navbar-nav">
+                        <!-- The hrefs here must match the ID attribute of the corresponding divs/containers -->
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="books.html">Books</a></li>
+                        <li class="nav-item"><a class="nav-link" href="series">Series</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    </ul>
+                </div>
+                   <!-- Buttons on the right -->
+                <div class="d-flex ms-auto">
+                  <a href="#" class="btn btn-warning me-2">Login</a>
+                  <a href="#" class="btn btn-warning">Sign Up</a>
+                </div>
+            </div>
+        </nav>
+
+    <!-- Pricing Section -->
+    <div class="pricing-container container">
+        <h2 class="fw-bold">Choose your reading experience</h2>
+
+        <div class="row justify-content-center mt-4">
+            <!-- Digital Copy -->
+            <div class="col-md-3 pricing-card">
+                <h4 class="fw-bold">Digital Copy</h4>
+                <h3>$7.99/monthly</h3>
+                <p>- Unlimited access -<br>Offline reading - No ads</p>
+            </div>
+
+            <!-- Premium Experience -->
+            <div class="col-md-3 pricing-card">
+                <div class="premium-box">
+                    <h4>Premium Experience</h4>
+                    <h3>$12.99/monthly</h3>
+                    <p>- Unlimited access - Offline reading - No ads - Exclusive content - Interactive features</p>
+                </div>
+            </div>
+
+            <!-- Family Sharing -->
+            <div class="col-md-3 pricing-card">
+                <h4 class="fw-bold">FAMILY SHARING</h4>
+                <h3>$16.99/monthly</h3>
+                <p>- Unlimited access - Offline reading - No ads - Exclusive content - Interactive features</p>
+            </div>
+        </div>
+
+        <!-- Subscription Buttons -->
+        <div class="mt-4">
+            <a href="checkout.html" class="btn btn-subscribe">Subscribe now</a>
+
+            <button class="btn btn-subscribe ms-3">Save annually</button>
+            <p class="save-text mt-2">Save 30% with annual plan</p>
+        </div>
+    </div>
+
+</body>
+</html>
